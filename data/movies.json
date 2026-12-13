@@ -1,5 +1,19 @@
 [
   {
+    "id": "5fb4a7ad-34dc-456a-9503-f03adc4bd939",
+    "title": "ENTRE PORTAS",
+    "genre": "Terror",
+    "year": "2026",
+    "duration": "20m",
+    "video": "https://youtu.be/fesYpgxifwU?is=G3Xop8xBkaPAy5B4",
+    "poster": "./assets/uploads/1797180994443-1000141563.jpg",
+    "synopsis": "Não Assista Esse Vídeo Sozinho\nNum curral isolado no meio da noite, o registo de uma câmara de segurança revela um idoso de aparência perturbadora e sorriso inquietante, vigiado ao longe por vultos e olhos a brilhar na escuridão entre o gado. O que parecia ser apenas mais uma gravação esquecida no arquivo da Estação Fantasma transforma-se num aviso sombrio: quem ousar ver as imagens até ao fim sozinho pode descobrir que o perigo não ficou preso do outro lado do ecrã.",
+    "releaseDate": "2026-12-13",
+    "featured": true,
+    "published": true,
+    "views": 0
+  },
+  {
     "id": "87cc1fe1-7e8f-4b54-81de-493da7ac159d",
     "title": "A bruxa",
     "genre": "Terror",
