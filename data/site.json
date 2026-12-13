@@ -21,6 +21,6 @@
   "show_popular": true,
   "show_favorites": true,
   "motion": "smooth",
-  "card_style": "poster",
-  "button_style": "solid"
+  "card_style": "square",
+  "button_style": "outline"
 }
