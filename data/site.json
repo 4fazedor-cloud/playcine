@@ -2,7 +2,7 @@
   "site_name": "PLAYCINE",
   "visual_style": "cinema",
   "accent_color": "#00ffff",
-  "font_family": "Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif",
+  "font_family": "system-ui, sans-serif",
   "hero_eyebrow": "SEU CINEMA • PLAYCINE",
   "hero_title": "Grandes histórias.\nUma tela para cada.",
   "hero_description": "Entre, escolha sua próxima história e aproveite uma experiência feita para quem ama cinema.",
