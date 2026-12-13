@@ -1,10 +1,10 @@
 {
   "site_name": "PLAYCINE",
   "visual_style": "cinema",
-  "accent_color": "#00ffff",
-  "font_family": "system-ui, sans-serif",
+  "accent_color": "#000000",
+  "font_family": "Impact, Haettenschweiler, sans-serif",
   "hero_eyebrow": "SEU CINEMA • PLAYCINE",
-  "hero_title": "Grandes histórias.\nUma tela para cada.",
+  "hero_title": "O LUGAR ONDE CURTIR",
   "hero_description": "Entre, escolha sua próxima história e aproveite uma experiência feita para quem ama cinema.",
   "hero_image": "https://raw.githubusercontent.com/4fazedor-cloud/playcine/main/file_000000009374820eb0922611a9eb5688.png](https://raw.githubusercontent.com/4fazedor-cloud/playcine/main/file_000000009374820eb0922611a9eb5688.png",
   "hero_video": "https://drive.google.com/file/d/14K0ow7k5UqWTppzra8zKhz3rZMllXQW3/view",
