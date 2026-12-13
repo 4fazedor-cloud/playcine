@@ -1,10 +1,10 @@
 {
   "site_name": "PLAYCINE",
   "visual_style": "crimson",
-  "accent_color": "#ff0000",
+  "accent_color": "#000000",
   "accent_secondary": "#ffffff",
-  "background_color": "#000000",
-  "surface_color": "#ff0000",
+  "background_color": "#ff0000",
+  "surface_color": "#520000",
   "text_color": "#c7905f",
   "muted_color": "#ffffff",
   "font_family": "Impact,sans-serif",
