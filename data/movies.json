@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "87cc1fe1-7e8f-4b54-81de-493da7ac159d",
+    "title": "A bruxa",
+    "genre": "Terror",
+    "year": "2026",
+    "duration": "1h 46m",
+    "video": "https://drive.google.com/file/d/1D3MUU3XTRhKrGMYZ9Y9FsYr8ux7Ptmd1/view?usp=drivesdk",
+    "poster": "",
+    "synopsis": "",
+    "releaseDate": "",
+    "featured": true,
+    "published": true,
+    "views": 0
+  }
+]
