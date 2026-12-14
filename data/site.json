@@ -1,7 +1,7 @@
 {
   "site_name": "PLAYCINE",
   "visual_style": "cinema",
-  "accent_color": "#ff0000",
+  "accent_color": "#0000ff",
   "font_family": "Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif",
   "hero_eyebrow": "SEU CINEMA • PLAYCINE",
   "hero_title": "Grandes histórias.\nUma tela para cada.",
@@ -25,7 +25,7 @@
   "card_style": "poster",
   "button_style": "solid",
   "bg_color": "#000000",
-  "surface_color": "#0000ff",
+  "surface_color": "#ff0000",
   "surface_alt_color": "#de8371",
   "text_color": "#f7f7fb",
   "muted_color": "#8f0000",
