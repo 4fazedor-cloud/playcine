@@ -1,0 +1,43 @@
+# PLAYCINE — versão pronta para receber seus filmes
+
+Projeto estático para GitHub Pages. O catálogo foi deixado vazio de propósito para você cadastrar seus filmes depois.
+
+## Estrutura
+- `index.html`: página pública, banner, destaques rotativos, catálogo, busca, filtros, favoritos e player.
+- `admin.html`: painel administrativo para cadastrar e administrar filmes e personalizar o site.
+- `data/movies.json`: catálogo inicial vazio (`[]`).
+- `data/site.json`: configurações do visual e do banner.
+- `assets/uploads/`: imagens enviadas pelo painel.
+- `playcine-hero.png`: imagem padrão do banner.
+
+Os arquivos `movies.json` e `site.json` da raiz foram retirados porque eram cópias antigas; a página e o painel usam somente os arquivos dentro de `data/`.
+
+## Melhorias incluídas
+- Destaques com rotação automática configurada para 8 segundos.
+- Transição gradual com fade e zoom discreto entre os destaques.
+- Degradê inferior para integrar o banner ao fundo da página.
+- Vídeo de fundo do destaque por filme, independente do link usado para assistir ao filme.
+- Campo opcional de vídeo de fundo geral nas configurações do banner.
+- Vídeos de fundo usam URL direta de arquivo MP4/WebM, autoplay silencioso, repetição e reprodução inline.
+
+## Como adicionar filmes depois
+No painel administrativo, cadastre o título, gênero, ano, duração, link do vídeo do filme, capa e sinopse. Para um vídeo no banner daquele filme, preencha também o campo separado **Vídeo de fundo do destaque** com um link direto MP4/WebM. Marque o filme como destaque.
+
+O link do filme (player) e o vídeo de fundo são campos diferentes. Um link de prévia `/view` do Google Drive não é um link direto adequado para vídeo de fundo.
+
+## Publicação
+1. Faça backup do repositório atual no GitHub.
+2. Extraia o ZIP.
+3. Envie o conteúdo da pasta `playcine-main` para a raiz do repositório, mantendo a pasta `data` e a pasta `assets`.
+4. Substitua os arquivos correspondentes quando o GitHub solicitar.
+5. Mantenha o GitHub Pages apontado para a branch e pasta raiz que você já utiliza.
+6. Abra o site e acesse o painel administrativo para cadastrar os filmes.
+
+## Acesso e publicação pelo painel
+O fluxo de autenticação por token Fine-grained do GitHub e publicação via GitHub API foi preservado. Use um token limitado ao repositório, com permissão `Contents: Read and write`. O token é mantido somente na memória da página durante a sessão; não o compartilhe nem o coloque nos arquivos.
+
+## Observações
+- Imagens enviadas pelo painel são otimizadas.
+- Favoritos são locais ao navegador/dispositivo do visitante.
+- A contagem de visualizações não é global/compartilhada, pois o projeto não usa backend.
+- A reprodução depende da hospedagem, permissões e compatibilidade do vídeo.
