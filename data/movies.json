@@ -1,5 +1,20 @@
 [
   {
+    "id": "bd058ec8-aa22-4389-9dee-44804f65b201",
+    "title": "A bruxa",
+    "genre": "Terror",
+    "year": "2026",
+    "duration": "1h 46m",
+    "video": "https://drive.google.com/file/d/1tyjGvteeUpd1TrpfoqHwIbjiKSDhb_v6/preview",
+    "heroVideo": "https://drive.google.com/file/d/1tyjGvteeUpd1TrpfoqHwIbjiKSDhb_v6/view?usp=drivesdk",
+    "poster": "./assets/uploads/1797247333479-1000141735.jpg",
+    "synopsis": "Perdida na floresta sob a luz da lua cheia, uma jovem tenta escapar de uma presença ancestral que espreita na escuridão. Quando encontra uma cabana isolada com uma luz acesa no meio da noite, descobre que o abrigo pode ser apenas uma armadilha — e que o verdadeiro terror já está logo atrás de si.",
+    "releaseDate": "2026-12-14",
+    "featured": true,
+    "published": true,
+    "views": 0
+  },
+  {
     "id": "31bbea07-ffeb-498a-8d0b-b1bbbd25ab8f",
     "title": "ENTRE PORTAS",
     "genre": "Terror",
