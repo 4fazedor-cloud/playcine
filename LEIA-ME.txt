@@ -1,0 +1,34 @@
+# PLAYCINE — versão aprimorada
+
+Projeto estático para GitHub Pages, sem servidor ou banco de dados externo. O catálogo começa vazio para você cadastrar os títulos do zero.
+
+## Arquivos
+- `index.html`: página pública com banner cinematográfico, destaques rotativos, catálogo, busca, filtros, favoritos e player.
+- `admin.html`: painel de criação com edição de filmes e ampla personalização visual.
+- `data/site.json`: configurações do visual.
+- `data/movies.json`: catálogo (inicia como `[]`).
+- `assets/playcine-hero.png`: imagem de fundo padrão.
+- `assets/uploads/`: criada quando você envia imagens pelo painel.
+
+## Instalação / atualização
+1. Faça backup do repositório atual no GitHub.
+2. Extraia este ZIP e envie o conteúdo da pasta `playcine` para a raiz do repositório, substituindo `index.html`, `admin.html`, `data/site.json`, `data/movies.json`, `.nojekyll` e a pasta `assets` quando solicitado.
+3. Mantenha o Pages configurado para a branch usada pelo seu projeto e a pasta raiz `/`.
+4. Abra o site e entre em `Acesso reservado` para administrar.
+
+**Atenção:** `data/movies.json` está vazio de propósito. Se você substituir o arquivo antigo, o catálogo antigo será trocado pelo catálogo vazio.
+
+## Acesso e publicação
+O fluxo de autenticação por token Fine-grained do GitHub e o mecanismo de publicação via GitHub API foram preservados nesta base. Use um token limitado a apenas este repositório, com permissão `Contents: Read and write`. O token é mantido somente na memória da página durante a sessão e não deve ser compartilhado. Não cole tokens em arquivos nem os envie por mensagem.
+
+## Google Drive
+Cole o link compartilhado do arquivo de vídeo. O painel converte links padrão `/file/d/ID` e `open?id=ID` para o player de pré-visualização do Drive. O arquivo precisa estar compartilhado com permissão adequada (por exemplo, “qualquer pessoa com o link”). A reprodução depende das regras, limites de tráfego e compatibilidade do Google Drive; ele não é um serviço CDN de streaming.
+
+## Destaques rotativos
+Marque filmes como `Aparecer em destaque`. O banner usa esses filmes; se não houver destaques marcados, usa os primeiros filmes publicados. O intervalo pode ser ajustado no painel entre 4 e 30 segundos. Com um único filme, o banner permanece estático.
+
+## Observações
+- Imagens enviadas pelo painel são otimizadas e limitadas a 800 KB.
+- Favoritos são locais ao navegador/dispositivo do visitante.
+- A contagem de visualizações não é global/compartilhada, pois o projeto não usa backend.
+- Publique apenas conteúdo para o qual você tenha autorização.
